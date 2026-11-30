@@ -9,6 +9,7 @@ bigfangroup.org
 cdn.coinsbee.com
 dnscheck.tools
 docs.amnezia.org
+download.imgburn.com
 files.tmdb.org
 gtorrent.club
 ifconfig.me
