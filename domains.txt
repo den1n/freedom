@@ -22,6 +22,7 @@ media.themoviedb.org
 musicbrainz.org
 nnmclub.to
 nnmstatic.win
+nssm.cc
 open.selezen.org
 prowlarr.com
 radarr.video
